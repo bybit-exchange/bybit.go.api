@@ -7,12 +7,16 @@ import (
 
 // APIError define API error when response status is 4xx or 5xx
 type APIError struct {
-	Code    int64  `json:"retCode"`
-	Message string `json:"retMsg"`
+	HTTPStatus int    `json:"-"`
+	Code       int64  `json:"retCode"`
+	Message    string `json:"retMsg"`
 }
 
 // Error return error code and message
 func (e APIError) Error() string {
+	if e.HTTPStatus != 0 {
+		return fmt.Sprintf("<APIError> HTTP %d, code=%d, msg=%s", e.HTTPStatus, e.Code, e.Message)
+	}
 	return fmt.Sprintf("<APIError> code=%d, msg=%s", e.Code, e.Message)
 }
 

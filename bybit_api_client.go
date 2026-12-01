@@ -254,9 +254,7 @@ func (c *Client) callAPI(ctx context.Context, r *request, opts ...RequestOption)
 	c.debug("response status code: %d", res.StatusCode)
 
 	if res.StatusCode >= http.StatusBadRequest {
-		var (
-			apiErr = new(handlers.APIError)
-		)
+		apiErr := &handlers.APIError{HTTPStatus: res.StatusCode}
 		e := json.Unmarshal(data, apiErr)
 		if e != nil {
 			c.debug("failed to unmarshal json: %s", e)
