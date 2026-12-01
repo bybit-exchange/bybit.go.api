@@ -1,0 +1,49 @@
+http_error_test.go
+  s_d59332d99f1af4::t_901dfc656f6262 6,14-17,27-30
+  s_d59332d99f1af4::t_926d690939857f 1-5,7-13,18-26,31-39
+RELEASE_NOTE.md
+  s_d59332d99f1af4::t_25cdf3fd1b4ba6 3-10
+  s_d59332d99f1af4::t_bc58acc7df4b8c 1-2,11-28
+bybit_api_client.go
+  s_d59332d99f1af4::t_9dbd1da89b674a 257
+card.go
+  s_412cdfceff154a::t_1bacb04bca3fb3 1-33
+consts.go
+  s_412cdfceff154a::t_de51a85e2c719b 5
+handlers/errors.go
+  s_d59332d99f1af4::t_b31e8ba515ba6d 10-12,17-19
+institution.go
+  s_412cdfceff154a::t_c8cf54998b610a 1-20
+models/cardResponse.go
+  s_d59332d99f1af4::t_c11a3b22ed4b49 1-97
+models/institutionResponse.go
+  s_412cdfceff154a::t_253c78b7ff513e 1-3
+models/spotMarginResponse.go
+  s_d59332d99f1af4::t_33c6e150493777 348-367
+spot_margin.go
+  s_412cdfceff154a::t_21be4071bd30a8 354-379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "180738e200f3ec260502fe14f3a3f5979fdfa816",
+  "prompts": {},
+  "sessions": {
+    "s_412cdfceff154a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f71-6c06-7e21-aea7-e4b15fe97d7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    },
+    "s_d59332d99f1af4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f83-1113-76c2-9a66-236510faa508",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
