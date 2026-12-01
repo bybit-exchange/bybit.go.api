@@ -1,3 +1,31 @@
+## 2026-12-01
+
+### New Functions (5)
+- QueryConnectionLimit
+- GetCardLimit
+- ListCard
+- GetTradeAutoRepay
+- SetTradeAutoRepay
+
+### New Structs (17)
+- ConnectionLimitResponse
+- OpenApiGetCardLimitReq
+- CardLimitResponse
+- OpenApiCardLimitVO
+- OpenApiCardLimitItemVO
+- CardLimitItemType
+- OpenApiListCardReq
+- CardListResponse
+- CardListPage
+- OpenApiCardVO
+- CardType
+- CardStatus
+- CardSubStatus
+- OpenApiCardShippingVO
+- GetTradeAutoRepayResponse
+- SetTradeAutoRepayRequest
+- SetTradeAutoRepayResponse
+
 ## 2026-11-09
 
 ### New Functions (39)
